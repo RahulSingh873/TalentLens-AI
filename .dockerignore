@@ -1,0 +1,16 @@
+# Virtual environments & local caches
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.git/
+.vscode/
+
+# Large archives & optional training CSVs not needed for inference container
+*.zip
+datasets/Resume.csv
+package-lock.json
+package_project.py
+.env
